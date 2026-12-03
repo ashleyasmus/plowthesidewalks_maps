@@ -1,0 +1,26 @@
+.map-card, .card, .tab-content, .html-fill-container {
+    min-width: 0;
+}
+
+.card {
+    border-color: var(--border);
+    box-shadow: none;
+}
+
+.tab-content {
+    padding-block: var(--space);
+}
+
+.zone-status {
+    min-height: 5rem;
+}
+
+.zone-status strong {
+    color: var(--purple);
+}
+
+@media (max-width: 48rem) {
+    .bslib-grid {
+        grid-template-columns: minmax(0, 1fr) !important;
+    }
+}

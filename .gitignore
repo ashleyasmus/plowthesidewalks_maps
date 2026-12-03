@@ -33,3 +33,14 @@ data-raw/311_Service_Requests.csv
 ~$ioritization logic.docx
 data-raw/SidewalkInventory_CMAP_2018/
 .secrets
+
+# Python environment, local credentials, and generated checks
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.env
+.env.*
+!.env.example
+.artifacts/

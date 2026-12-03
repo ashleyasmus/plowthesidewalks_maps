@@ -1,0 +1,31 @@
+[project]
+name = "plow-the-sidewalks"
+version = "0.1.0"
+description = "A Chicago sidewalk-plowing visualization, built with Shiny for Python."
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "great-tables>=1.2,<2",
+    "ipyleaflet>=0.20,<0.21",
+    "plotly>=7.2,<8",
+    "polars>=1.44,<2",
+    "polars-st>=0.11,<0.12",
+    "shiny>=1.9,<2",
+    "shinywidgets>=0.8.2,<0.9",
+]
+
+[dependency-groups]
+dev = ["pytest>=9,<10", "ruff>=0.14,<1"]
+
+[tool.uv]
+package = false
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

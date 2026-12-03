@@ -1,0 +1,61 @@
+body {
+    margin: 0;
+    color: var(--ink);
+    background: var(--paper);
+    font-family: system-ui, sans-serif;
+    line-height: 1.6;
+}
+
+main {
+    max-width: 76rem;
+    margin-inline: auto;
+    padding: clamp(1rem, 4vw, 3rem);
+}
+
+h1, h2, h3, .card-header {
+    color: var(--purple);
+    font-weight: 700;
+}
+
+h1 {
+    max-width: 20ch;
+    font-size: clamp(2rem, 5vw, 3.6rem);
+    line-height: 1.1;
+    letter-spacing: -0.035em;
+}
+
+.eyebrow {
+    color: var(--purple);
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    font-size: 0.85rem;
+}
+
+.intro {
+    font-size: 1.2rem;
+}
+
+.demo-notice {
+    padding: var(--space);
+    background: var(--surface);
+    border-inline-start: 4px solid var(--purple);
+}
+
+:focus-visible {
+    outline: 3px solid var(--purple);
+    outline-offset: 3px;
+}
+
+.skip-link {
+    position: absolute;
+    top: -5rem;
+    left: 1rem;
+    z-index: 2000;
+    padding: 0.75rem;
+    color: var(--purple);
+    background: var(--accent);
+}
+
+.skip-link:focus {
+    top: 1rem;
+}
